@@ -59,7 +59,7 @@ setInterval(function(){
 },1000);
 ```
 ## Read Analog
-Read Analog Data and Send to the Cloudino Server Console
+Read Analog Data and Post the data to defined IoT Server
 ```
 //import Cloudino, Timer and GPIO
 require("Cloudino");
@@ -73,7 +73,7 @@ function read()
   //analog signal from (0 - 1 volts)
   var s=analogRead();
   //Post Analog data to defined Server
-  Cloudino.print("sens:"+s);  
+  Cloudino.post("analog",s);  
 }
 
 //Create timer every second (1000ms)
