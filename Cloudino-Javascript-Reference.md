@@ -194,104 +194,150 @@ Member operators provide access to a property or method of an object
 #### new
 The new operator creates an instance of a constructor.
 
-Increment and decrement
+### Increment and decrement
 Postfix/prefix increment and postfix/prefix decrement operators.
-A++
+
+#### A++
 Postfix increment operator.
-A--
+
+#### A--
 Postfix decrement operator.
-Unary operators
+
+### Unary operators
 A unary operation is operation with only one operand.
-delete
+
+#### delete
 The delete operator deletes a property from an object.
-+
+
+#### +
 The unary plus operator converts its operand to Number type.
--
+
+#### -
 The unary negation operator converts its operand to Number type and then negates it.
-~
+
+#### ~
 Bitwise NOT operator.
-!
+
+#### !
 Logical NOT operator.
-Arithmetic operators
+
+### Arithmetic operators
 Arithmetic operators take numerical values (either literals or variables) as their operands and return a single numerical value.
-+
+
+#### +
 Addition operator.
--
+
+#### -
 Subtraction operator.
-/
+
+#### /
 Division operator.
-*
+
+#### *
 Multiplication operator.
-%
+
+#### %
 Remainder operator.
-Relational operators
+
+### Relational operators
 A comparison operator compares its operands and returns a Boolean value based on whether the comparison is true.
 
-<
+#### <
 Less than operator.
->
+
+#### >
 Greater than operator.
-<=
+
+#### <=
 Less than or equal operator.
->=
+
+#### >=
 Greater than or equal operator.
-Note: => is not an operator, but the notation for Arrow functions.
+
+> Note: => is not an operator, but the notation for Arrow functions.
 
 
-Equality operators
+### Equality operators
 The result of evaluating an equality operator is always of type Boolean based on whether the comparison is true.
-==
+
+#### ==
 Equality operator.
-!=
+
+#### !=
 Inequality operator.
-===
+
+#### ===
 Identity operator.
-!==
+
+#### !==
 Nonidentity operator.
-Bitwise shift operators
+
+### Bitwise shift operators
 Operations to shift all bits of the operand.
-<<
+
+#### <<
 Bitwise left shift operator.
->>
+
+#### >>
 Bitwise right shift operator.
-Binary bitwise operators
+
+### Binary bitwise operators
 Bitwise operators treat their operands as a set of 32 bits (zeros and ones) and return standard JavaScript numerical values.
-&
+
+#### &
 Bitwise AND.
-|
+
+#### |
 Bitwise OR.
-^
+
+#### ^
 Bitwise XOR.
-Binary logical operators
+
+### Binary logical operators
 Logical operators are typically used with boolean (logical) values, and when they are, they return a boolean value.
-&&
+
+#### &&
 Logical AND.
-||
+
+#### ||
 Logical OR.
-Conditional (ternary) operator (Not supported)
+
+#### Conditional (ternary) operator (Not supported)
 (condition ? ifTrue : ifFalse)
 The conditional operator returns one of two values based on the logical value of the condition.
-Assignment operators
+
+### Assignment operators
 An assignment operator assigns a value to its left operand based on the value of its right operand.
-=
+
+#### =
 Assignment operator.
-*=
+
+#### *=
 Multiplication assignment.
-/=
+
+#### /=
 Division assignment.
-%=
+
+#### %=
 Remainder assignment.
-+=
+
+#### +=
 Addition assignment.
--=
+
+#### -=
 Subtraction assignment
-<<=
+
+#### <<=
 Left shift assignment.
->>=
+
+#### >>=
 Right shift assignment.
-&=
+
+#### &=
 Bitwise AND assignment.
-^=
+
+#### ^=
 Bitwise XOR assignment.
-|=
+
+#### |=
 Bitwise OR assignment.
