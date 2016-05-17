@@ -1,0 +1,20 @@
+## Blink
+```
+//import GPIO and Timer
+require("GPIO");
+require("Timer");
+
+//initialize digital pin 1 as an output.
+pinMode(1, OUTPUT);
+
+//Global Variable for led state
+var led=0;
+
+//Create timer every second (1000ms)
+setInterval(function(){
+  //turn the LED on or off based on led variable
+  digitalWrite(1, led);
+  //change led state
+  led=led^1;
+},1000);
+```
