@@ -58,3 +58,24 @@ setInterval(function(){
   led=led^1;
 },1000);
 ```
+## Read Analog
+Read Analog Data and Send to the Cloudino Server Console
+```
+//import Cloudino, Timer and GPIO
+require("Cloudino");
+require("Timer");
+require("GPIO");
+
+function read()
+{
+  //read analog data
+  //return 10 bits value (0 - 1024) 
+  //analog signal from (0 - 1 volts)
+  var s=analogRead();
+  //Post Analog data to defined Server
+  Cloudino.print("sens:"+s);  
+}
+
+//Create timer every second (1000ms)
+setInterval(read,1000);
+´´´
