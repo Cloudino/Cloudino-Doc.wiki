@@ -38,7 +38,7 @@ These are the fundamental, basic objects upon which all other objects are based.
 * Math
 
 ### Require Function
-This describe de functions that are importe usinf the function require
+These section describe de functions that are imported using the function require
 
 **Example:**
 
