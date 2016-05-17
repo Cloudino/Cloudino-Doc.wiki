@@ -1,91 +1,108 @@
-Cloudino Javascript Reference
+# Cloudino Javascript Reference
 Cloudino JavaScript Language Reference 
-Global Objects
+
+## Global Objects
 This section describe all the JavaScript standard built-in objects.
-Value properties
+
+### Value properties
 These global properties return a simple value; they have no properties or methods.
-•	undefined
-•	null literal
-Function properties
+* undefined
+* null literal
+
+### Function properties
 These global functions—functions which are called globally rather than on an object—directly return their results to the caller.
-•	eval(text)			// execute the given code
-•	parseFloat(str)		
-•	parseInt(str)
-•	reset()
-•	restart()
-•	require(name)
-•	print(text)
-•	dump()		
 
-Fundamental objects
+* eval(text)			// execute the given code
+* parseFloat(str)		
+* parseInt(str)
+* reset()
+* restart()
+* require(name)
+* print(text)
+* dump()		
+
+### Fundamental objects
 These are the fundamental, basic objects upon which all other objects are based. 
-•	Object
-•	String
-•	Array
+* Object
+* String
+* Array
 
-Objects imported by require
-•	Number
-•	Math
-Require Function
+### Objects imported by require
+* Number
+* Math
+
+### Require Function
 This describe de functions that are importe usinf the function require
-Example:
 
+**Example:**
+
+```
 require(“Cloudino”);
 Cloudino.print(“Hello World”);
+```
+```
 require(“GPIO”);
 pinMode(1, OUTPUT);
 digitalWrite(1,HIGH);
+```
 
-Cloudino
-•	Cloudino.post(topic,data)
-•	Cloudino.print(txt)
-•	Cloudino.on(topic, funct)
-GPIO
-•	HIGH=1;
-•	LOW=0;
-•	INPUT=0;
-•	OUTPUT=1;
-•	INPUT_PULLUP=2;
-•	pinMode(pin,mode)
-•	digitalWrite(pin,value)
-•	digitalRead(pin)
-•	analogRead()
-•	analogWrite(pin,value)
-Object
-•	Object.dump()
-•	Object.clone()
-Rand
-•	Math.rand()
-•	Math.randInt(min, max)
-String
-•	String.indexOf(search)		// find the position of a string in a string, -1 if not
-•	String.lastIndexOf(search)	// find the last position of a string in a string, -1 if not
-•	String.substring(lo,hi)
-•	String.charAt(pos)
-•	String.charCodeAt(pos)
-•	String.fromCharCode(char)
-•	String.split(separator)
-Array
-•	Array.contains(obj)
-•	Array.remove(obj)
-•	Array.join(separator)
-Timer
-•	setInterval(funct,time_ms)
-•	clearInterval(id)
-•	setTimeout(funct,time_ms)
-•	clearTimeout(id)
-JSON
-•	JSON.stringify(obj, replacer)	// convert to JSON. replacer is ignored at the moment
+#### Cloudino
+* Cloudino.post(topic,data)
+* Cloudino.print(txt)
+* Cloudino.on(topic, funct)
 
-Math
-•	Math.abs(a)
-•	Math.round(a)
-•	Math.min(a,b)
-•	Math.max(a,b)
-•	Math.PI()
-•	Math.sqrt(a)
+#### GPIO
+* HIGH=1;
+* LOW=0;
+* INPUT=0;
+* OUTPUT=1;
+* INPUT_PULLUP=2;
+* pinMode(pin,mode)
+* digitalWrite(pin,value)
+* digitalRead(pin)
+* analogRead()
+* analogWrite(pin,value)
 
-Statements
+#### Object
+* Object.dump()
+* Object.clone()
+
+#### Rand
+* Math.rand()
+* Math.randInt(min, max)
+
+#### String
+* String.indexOf(search)		// find the position of a string in a string, -1 if not
+* String.lastIndexOf(search)	// find the last position of a string in a string, -1 if not
+* String.substring(lo,hi)
+* String.charAt(pos)
+* String.charCodeAt(pos)
+* String.fromCharCode(char)
+* String.split(separator)
+
+#### Array
+* Array.contains(obj)
+* Array.remove(obj)
+* Array.join(separator)
+
+#### Timer
+* setInterval(funct,time_ms)
+* clearInterval(id)
+* setTimeout(funct,time_ms)
+* clearTimeout(id)
+
+#### JSON
+* JSON.stringify(obj, replacer)	// convert to JSON. replacer is ignored at the moment
+
+#### Math
+* Math.abs(a)
+* Math.round(a)
+* Math.min(a,b)
+* Math.max(a,b)
+* Math.PI()
+* Math.sqrt(a)
+
+## Statements
 This chapter documents all the JavaScript statements and declarations.
 For an alphabetical listing see the sidebar on the left.
 Control flow
