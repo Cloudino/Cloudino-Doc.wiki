@@ -1,5 +1,6 @@
-# Cloudino Javascript Reference
 Cloudino JavaScript Language Reference 
+
+[TOC]
 
 ## Global Objects
 This section describe all the JavaScript standard built-in objects.
@@ -40,6 +41,7 @@ This describe de functions that are importe usinf the function require
 require(“Cloudino”);
 Cloudino.print(“Hello World”);
 ```
+
 ```
 require(“GPIO”);
 pinMode(1, OUTPUT);
@@ -105,58 +107,86 @@ digitalWrite(1,HIGH);
 ## Statements
 This chapter documents all the JavaScript statements and declarations.
 For an alphabetical listing see the sidebar on the left.
-Control flow
-Block
+
+### Control flow
+
+#### Block
 A block statement is used to group zero or more statements. The block is delimited by a pair of curly brackets.
-break
+
+#### break
 Terminates the current loop, switch, or label statement and transfers program control to the statement following the terminated statement.
-continue
+
+#### continue
 Terminates execution of the statements in the current iteration of the current or labeled loop, and continues execution of the loop with the next iteration.
-Empty
+
+#### Empty
 An empty statement is used to provide no statement, although the JavaScript syntax would expect one.
-if...else
+
+#### if...else
 Executes a statement if a specified condition is true. If the condition is false, another statement can be executed.
-switch
+
+#### switch
 Evaluates an expression, matching the expression's value to a case clause, and executes statements associated with that case.
-Declarations
-var
+
+### Declarations
+
+#### var
 Declares a variable, optionally initializing it to a value.
-Functions and classes
-function
+
+### Functions and classes
+
+#### function
 Declares a function with the specified parameters.
-return
+
+#### return
 Specifies the value to be returned by a function.
-Iterations
-do...while
+
+### Iterations
+
+#### do...while
 Creates a loop that executes a specified statement until the test condition evaluates to false. The condition is evaluated after executing the statement, resulting in the specified statement executing at least once.
-for…else
+
+#### for…else
 Creates a loop that consists of three optional expressions, enclosed in parentheses and separated by semicolons, followed by a statement executed in the loop.
-while
+
+#### while
 Creates a loop that executes a specified statement as long as the test condition evaluates to true. The condition is evaluated before executing the statement.
-Others
-require
+
+### Others
+
+#### require
 User to import extended modules
-Expressions and operators
-This chapter documents all the JavaScript expressions and operators.
+
+## Expressions and operators
+This section documents all the JavaScript expressions and operators.
 For an alphabetical listing see the sidebar on the left.
-Primary expressions
+
+### Primary expressions
 Basic keywords and general expressions in JavaScript.
-this
+
+#### this
 The this keyword refers to the function's execution context.
-function
+
+#### function
 The function keyword defines a function expression.
-[]
+
+#### []
 Array initializer/literal syntax.
-{}
+
+#### {}
 Object initializer/literal syntax.
-( )
-Grouping operator.
+
+#### ( )
+
+### Grouping operator.
 Left-hand-side expressions
 Left values are the destination of an assignment.
-Property accessors
+
+#### Property accessors
 Member operators provide access to a property or method of an object
 (object.property and object["property"]).
-new
+
+#### new
 The new operator creates an instance of a constructor.
 
 Increment and decrement
