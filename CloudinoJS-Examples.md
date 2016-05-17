@@ -1,4 +1,4 @@
-## Cloudino Hello World 
+## Hello World 
 Send Hello World text to the Cloudino Server Console
 ```
 //import Cloudino Object
@@ -6,6 +6,22 @@ require("Cloudino");
 
 //Send text to Server Console
 Cloudino.print('Hello World');
+```
+
+## Timed Hello World 
+Send Hello World text to the Cloudino Server Console every second
+```
+//import Cloudino Object
+require("Cloudino");
+require("Timer");
+
+var x=0;
+//Create timer every second (1000ms)
+setInterval(function(){
+//Send text to Server Console
+Cloudino.print('Hello World '+x);
+x++;
+},1000);
 ```
 
 ## Blink
