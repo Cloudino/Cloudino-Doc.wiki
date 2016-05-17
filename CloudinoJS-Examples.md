@@ -1,4 +1,28 @@
+## Cloudino Hello World 
+Send Hello World text to the Cloudino Server Console
+```
+//import Cloudino Object
+require("Cloudino");
+
+//Send text to Server Console
+Cloudino.print('Hello World');
+```
+
 ## Blink
+Turn the internal led ON and OFF every second
+```
+require("GPIO");
+require("Timer");
+
+pinMode(1, OUTPUT);
+
+var led=0;
+setInterval(function(){
+  digitalWrite(1, led);
+  led=led^1;
+},1000);
+```
+With Comments
 ```
 //import GPIO and Timer
 require("GPIO");
