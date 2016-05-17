@@ -13,7 +13,7 @@ This section describe all the JavaScript standard built-in objects.
 ### Value properties
 These global properties return a simple value; they have no properties or methods.
 * undefined
-* null literal
+* null (literal)
 
 ### Function properties
 These global functions—functions which are called globally rather than on an object—directly return their results to the caller.
