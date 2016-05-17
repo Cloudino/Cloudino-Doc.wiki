@@ -1,5 +1,3 @@
-## Cloudino JavaScript Language Reference 
-
 CloudinoJS is a subset of JavaScript language based on [TinyJS](https://github.com/gfwilliams/tiny-js) and ported to ESP8266 by [Javier Solis](mailto://softjei@gmail.com)
 
 Currently CloudinoJS supports:
