@@ -339,5 +339,5 @@ Bitwise AND assignment.
 #### ^=
 Bitwise XOR assignment.
 
-#### |=
+#### |= 
 Bitwise OR assignment.
