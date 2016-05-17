@@ -1,6 +1,11 @@
 Cloudino JavaScript Language Reference 
 
-[TOC]
+Currently Cloudino JavaScript supports:
+
+* Variables, Arrays, Structures
+* JSON parsing and output
+* Functions
+* Objects with Inheritance (not fully implemented)
 
 ## Global Objects
 This section describe all the JavaScript standard built-in objects.
