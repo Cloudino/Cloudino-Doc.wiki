@@ -7,7 +7,7 @@ The WiFi Cloud Connector is not like an Arduino shield, is an other processor wo
 ![Cloudino CC](https://github.com/Cloudino/Cloudino-Doc/raw/master/Cloudino.png)
 
 If you want to make your own Cloudino Module you can start with:
-* [Cloudino Connector Squema](https://github.com/Cloudino/Cloudino-Doc/wiki/Cloudino-WiFi-Connecto-Schema)
+* [Cloudino Connector Squema](https://github.com/Cloudino/Cloudino-Doc/wiki/Cloudino-WiFi-Connector-Schema)
 * [Make your first Cloudino](https://github.com/Cloudino/Cloudino-Doc/wiki/Make-your-first-Cloudino)
 
 ## Features (Cloudino Cloud Connector)
