@@ -1,1 +1,1 @@
-TODO
+![Cloudino Arquitecture](https://github.com/Cloudino/Cloudino-Doc/raw/master/Cloudino_Achitecture.png)
