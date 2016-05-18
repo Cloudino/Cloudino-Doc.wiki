@@ -1,1 +1,1 @@
-TODO
+![Cloudino_Arduino_Connection](https://github.com/Cloudino/Cloudino-Doc/raw/master/Cloudino_Arduino_Connection.png)
