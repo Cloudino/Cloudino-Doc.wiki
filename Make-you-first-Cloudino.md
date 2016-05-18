@@ -1,4 +1,6 @@
-You could use any ESP8266 module available as your Cloudino. After flashing the Cloudino firmware into a module, it becomes a **“Cloudino WiFi Cloud Connector”**. So you can start to configure you Cloudino with the Web Interface and connect you module to the Cloudino Server. Please following the instructions below to make you Cloudino step by step:
+You could use any ESP8266 module available as your Cloudino. 
+![ESP8266](https://github.com/Cloudino/Cloudino-Doc/raw/master/esp.jpg)
+After flashing the Cloudino firmware into a module, it becomes a **“Cloudino WiFi Cloud Connector”**. So you can start to configure you Cloudino with the Web Interface and connect you module to the Cloudino Server. Please following the instructions below to make you Cloudino step by step:
 
 1. Download the Cloudino latest [firmware](http://cloudino.io/firmware/cloudino/esp-12/Cloudino.bin)
 2. Connect the ESP8266 module with a USB-Serial(TTL) convertor. 
