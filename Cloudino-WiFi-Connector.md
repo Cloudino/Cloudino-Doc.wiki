@@ -10,7 +10,23 @@ If you want to make your own Cloudino Module you can start with:
 * [Cloudino Connector Squema](https://github.com/Cloudino/Cloudino-Doc/wiki/Cloudino-WiFi-Connecto-Schema)
 * [Make your first Cloudino](https://github.com/Cloudino/Cloudino-Doc/wiki/Make-your-first-Cloudino)
 
-## Characteristics
+## Features (Cloudino Cloud Connector)
+* Simple Wifi Web Configuration (Access Point)
+* Captive Portal
+* Based on low cost ESP8266
+* Arduino IDE Integration
+* Wifi and Cloud Arduino Programming
+* Built in IoT Protocols
+  * Cloudino Protocol
+  * Orion Context Broker (FIWARE)
+  * MQTT
+  * COAP
+* mDNS Support
+* JavaScript Interpreter
+* Basic Authentication
+* OTA Updates
+
+## Features (ESP Module)
 
 * 32-bit RISC CPU: Tensilica Xtensa LX106 running at 80 MHz
 * 64 KiB of instruction RAM, 96 KiB of data RAM
