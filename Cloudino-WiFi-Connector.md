@@ -1,10 +1,14 @@
 The WiFi Cloud Connector is based on the ESP8266 module and is one of the main component of the Cloudino Platform which allows you to connect any Arduino or Microcontroller to the Internet in simple way.
 
-![Cloudino CC](https://github.com/Cloudino/Cloudino-Doc/raw/master/Cloudino.png)
-
 The WiFi Cloud Connector is not like an Arduino shield, is an other processor working in parallel dedicated only to the network layer including the IoT protocols, leaving the Arduino dedicated to the connectivity with the sensors and actuators, while allowing reprogramming Arduino via WiFi or Cloud.
 
-If you want to make your own Cloudino Module you can start with [Make your first Cloudino](https://github.com/Cloudino/Cloudino-Doc/wiki/Make-your-first-Cloudino)
+## Cloudino Connector 
+
+![Cloudino CC](https://github.com/Cloudino/Cloudino-Doc/raw/master/Cloudino.png)
+
+If you want to make your own Cloudino Module you can start with:
+* [Cloudino Connector Squema](https://github.com/Cloudino/Cloudino-Doc/wiki/Cloudino-WiFi-Connecto-Schema)
+* [Make your first Cloudino](https://github.com/Cloudino/Cloudino-Doc/wiki/Make-your-first-Cloudino)
 
 ## Characteristics
 
