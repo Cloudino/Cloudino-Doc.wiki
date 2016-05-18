@@ -1,1 +1,1 @@
-TODO
+![Cloudino Squematic](https://github.com/Cloudino/Cloudino-Doc/raw/master/Cloudino_squematic.png)
