@@ -78,11 +78,11 @@ function read()
 
 //Create timer every second (1000ms)
 setInterval(read,1000);
-´´´
+```
 
 ## DigitalWrite and On Server Messages
 Turn On Led from Server Message "led"
-´´´
+```
 //import Cloudino and GPIO
 require("Cloudino");
 require("GPIO");
@@ -106,4 +106,4 @@ function onLed(msg)
 
 //Register to receive messages with topic "led" 
 Cloudino.on("led",onLed);
-´´´
+```
