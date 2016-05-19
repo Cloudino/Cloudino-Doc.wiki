@@ -302,7 +302,7 @@ Logical AND.
 #### ||
 Logical OR.
 
-#### Conditional (ternary) operator (Not supported)
+#### Conditional (ternary) operator
 (condition ? ifTrue : ifFalse)
 The conditional operator returns one of two values based on the logical value of the condition.
 
