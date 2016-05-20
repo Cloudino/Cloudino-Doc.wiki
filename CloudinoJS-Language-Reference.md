@@ -109,6 +109,9 @@ digitalWrite(1,HIGH);
 * Math.PI()
 * Math.sqrt(a)
 
+#### DHT11
+* DHT11.read(pin)	// Read DHT11 Temperature and Humidity sensor
+
 ## Statements
 This chapter documents all the JavaScript statements and declarations.
 For an alphabetical listing see the sidebar on the left.
