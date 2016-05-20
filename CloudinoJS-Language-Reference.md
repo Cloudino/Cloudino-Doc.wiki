@@ -99,7 +99,7 @@ digitalWrite(1,HIGH);
 * clearTimeout(id)
 
 #### JSON
-* JSON.stringify(obj, replacer)	// convert to JSON. replacer is ignored at the moment
+* JSON.stringify(obj)	// convert to JSON
 
 #### Math
 * Math.abs(a)
