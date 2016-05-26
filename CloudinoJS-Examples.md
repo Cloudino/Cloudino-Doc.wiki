@@ -107,3 +107,17 @@ function onLed(msg)
 //Register to receive messages with topic "led" 
 Cloudino.on("led",onLed);
 ```
+
+## Read DHT11 Sensor
+Read a DHT11 Sensor
+```
+require("Cloudino");
+require("Timer");
+require("DHT11");
+
+setInterval(function(){
+  var sens=DHT11.read(14);
+  Cloudino.post("temperature",sens.temperature);
+  Cloudino.post("humidity",sens.humidity);
+},1000);
+```
