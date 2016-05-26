@@ -96,7 +96,7 @@ function onLed(msg)
   if(msg=="ON")
   {
     //turn the LED ON
-  	digitalWrite(1,HIGH);    
+    digitalWrite(1,HIGH);    
   }else
   {
     //turn the LED OFF
@@ -111,12 +111,16 @@ Cloudino.on("led",onLed);
 ## Read DHT11 Sensor
 Read a DHT11 Sensor
 ```
+//import Cloudino, Timer and DHT11
 require("Cloudino");
 require("Timer");
 require("DHT11");
 
+//Create timer every second (1000ms)
 setInterval(function(){
+  //Read DHT11 on GPIO 14
   var sens=DHT11.read(14);
+  //Post temperature an humidity data to defined Server
   Cloudino.post("temperature",sens.temperature);
   Cloudino.post("humidity",sens.humidity);
 },1000);
