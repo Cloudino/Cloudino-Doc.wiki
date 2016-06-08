@@ -133,9 +133,10 @@ Stream data to data.sparkfun.com
 require("Cloudino");
 require("HTTP");
 
-var ret=HTTP.get("HTTP://data.sparkfun.com/input/w9JNOWYqwzTk1QdbgDpBU3do1PA?private_key=OaxZO7dNjBfvPZm8ODVEHxO43y5&humidity=30&temp=23");
-if(ret)
-    Cloudino.print(ret);  
-else 
-    Cloudino.print("Error getting data");  
+var ret=HTTP.get("http://192.168.100.2:8080/input/w9JNOWYqwzTk1QdbgDpBU3do1PA?private_key=OaxZO7dNjBfvPZm8ODVEHxO43y5&humidity=30&temp=23");
+if(ret!==undefined){
+  Cloudino.print(ret); 
+}else {
+  Cloudino.print("Error getting data");
+}
 ```
