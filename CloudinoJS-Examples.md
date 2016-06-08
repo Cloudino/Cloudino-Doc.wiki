@@ -125,3 +125,15 @@ setInterval(function(){
   Cloudino.post("humidity",sens.humidity);
 },1000);
 ```
+
+## HTTP Get 
+Stream data to data.sparkfun.com
+```
+require("Cloudino");
+require("HTTP");
+
+var get="HTTP://data.sparkfun.com/input/w9JNOWYqwzTk1QdbgDpBU3do1PA?private_key=OaxZO7dNjBfvPZm8ODVEHxO43y5&humidity=30&temp=23";
+Cloudino.print(get);
+var ret=HTTP.get(get);
+Cloudino.print(ret);  
+```
