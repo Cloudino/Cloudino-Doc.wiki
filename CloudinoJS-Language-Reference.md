@@ -112,6 +112,10 @@ digitalWrite(1,HIGH);
 #### DHT11
 * DHT11.read(pin)	// Read DHT11 Temperature and Humidity sensor
 
+#### HTTP
+* HTTP.get(url)	                 // Get http response from url, return String with the response or undefined if not success
+* HTTP.send(host,port,content)	 // Send http content to host and port, return String with the response or undefined if not success
+
 ## Statements
 This chapter documents all the JavaScript statements and declarations.
 For an alphabetical listing see the sidebar on the left.
