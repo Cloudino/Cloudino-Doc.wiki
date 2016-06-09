@@ -18,14 +18,13 @@ These global properties return a simple value; they have no properties or method
 ### Function properties
 These global functions—functions which are called globally rather than on an object—directly return their results to the caller.
 
-* eval(text)			// execute the given code
+* eval(text)		       // execute the given code
 * parseFloat(str)		
 * parseInt(str)
-* reset()
-* restart()
-* require(name)
-* print(text)
-* dump()		
+* reset()                      //Reset the JScript Engine
+* restart()                    //Reset the WiFI Cloud Connector
+* require(name)                //Import module
+* print(text)		       //Print text to the Console
 
 ### Fundamental objects
 These are the fundamental, basic objects upon which all other objects are based. 
