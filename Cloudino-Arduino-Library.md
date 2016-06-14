@@ -1,33 +1,61 @@
-Esta biblioteca define una clase: **Cloudino**, la que contiene varios métodos mediante los cuales una placa Arduino puede comunicarse y hacer uso de los servicios de comunicación de Cloudino, así como poder programar la ejecución de tareas.
+## The Cloudino Class
 
-Para hacer uso de esta biblioteca primero necesitamos incluirla y generar una variable que servirá para invocar los métodos de Cloudino, esto mediante las instrucciones:
+As a part of this library it is presented the Class: Cloudino. This class contains several methods that allows Arduino’s users establish a communication bridge between their projects (Arduino boards) and the Cloud Services of Cloudino. It is worth pointing that this Class provides a unique tool that offers the possibility to reprogram and debug code to update specific tasks of our remote devices.
 
+The first step to use this library into your project is to include it as a header into the code and generate a global variable that will be used to invoke the methods of this Class.
 ```
 #include <Cloudino.h>
 Cloudino cdino;
-````
-Arduino es un sistema que permite la carga de programas que deberán contener un par de métodos básicos, un void **setup()** que se invocará al iniciar o tras un reset a la placa y un void **loop()** que será invocado dentro de un ciclo continuo, hasta que la tarjeta se apague o reciba un reset.
+```
+## The Begin and Loop method
 
-Durante el método **setup** se configura la forma en que la tarjeta operará, aquí también se configura Cloudino y una vez configurado se deberá invocar su método void **begin()**, también será necesario invocar el método void **loop()** al inicio del loop del Arduino, esto se necesita hacer para incorporar las funciones de esta plataforma.
+Arduino is an open source platform focused in microcontroller devices. It allows to automate, in a very easy way, different electronical projects [1]. In terms of software, Arduino is a system that allows to load new code to a board using two basic methods:
 
+* void setup() 
+* void loop()
+
+The **setup()** method of Arduino is invoked when the device is started or after a reset action is executed. The **loop()** method will be invoked within a continuous cycle, and it will persist till the device be shut down or after a reset action is executed.
+
+In the **setup()** method it is established the way that the Arduino board will work. Into this step the **Wifi Cloud Connector hardware device of Cloudino (WCC)** must be configured as well, in order to establish its initial conditions. Once the **WCC** is configured it is necessary to invoke the void **begin()** method of Cloudino Class to properly start the **WCC** device.
+
+After the initial conditions of the **WCC** device were set; it is necessary to invoked the **loop()** method of **Cloudino** (**cdino.loop()**) inside the **loop()** method of Arduino, it is done in this way because it is the manner that we properly incorporate the functions of **Cloudino** platform into Arduino’s code.
+
+Please see the next lines of code:
 ```
 void setup()
 {
-//… mas instrucciones
+   // TODO: 
    cdino.begin();
 }
 
-void loop()
+void loop() //this is the void loop() method of Arduino
+
 {
-   cdino.loop();
-//… mas instrucciones
+   cdino.loop(); // this is the void loop() method of Cloudino
+   // TODO:
 }
 ```
-Para enviar mensajes a la consola de Cloudino se utiliza el método **print**, que recibe la cadena a enviar; si nos encontramos en la pestaña Console del portal, podremos estar viendo los mensajes que el Arduino escribe con este método; el dispositivo siempre estará enviando esta información al servidor, pero sólo cuando se está en la pestaña correcta es posible leer los mensajes.
+
+###The Print method.
+
+Once the Arduino board is programed it can send or receive messages from the Cloud, by this protocol it is possible to interact with physical objects and get information about the variables that they are measuring and set a possible response. **Cloudino** has a console of messages where they can be seen, like a ‘hello world’ message, which traditionally indicates that everything is running properly. So, using this tool it is possible to make debugging from the Cloud side without being connected to a wire like typically is done using the Arduino configuration.
+
+In order to send a message to the console of **Cloudino** it is necessary to use the **print()** method of 
+**Cloudino** (**cdino.print()**). If we go to the portal of **Cloudino** and look for the specific **WCC** device in which we are working on, in its console section, we will be able to see the messages that an Arduino device is sending by using the **print()** method. Remember that, if we use the **cdino.print()** method the **WCC** device will always be sending information to the server, but it is important to be in the correct place in the web platform to see it.
+
+Please see the next line of code:
+
 ```
-    cdino.print("Hola Mundo!");
+cdino.print("Hola Mundo!");
 ```
-Cloudino, en su pantalla de configuración nos permite configurar servicios en la nube para interactuar con nuestro dispositivo, y en el portal [Cloudino.io](http://cloudino.io) podemos registrar el dispositivo y obtener un token, que le permitirá el acceso al dispositivo así como lo identificará con su usuario registrado, de esta manera Cloudino puede estar publicando estados de situaciones que puede sensar en sus puertos o actuar en consecuencia a mensajes que recibe desde internet; para recibir mensajes desde el servidor que se configure será necesario agregar la llamada a un método on en el método **setup()** de Arduino, esta llamada requiere de saber a que tópico se va a subscribir y que método deberá invocarse cuando se reciba un mensaje bajo el tópico seleccionado, este método recibirá una cadena con el mensaje que recibió el dispositivo desde el portal. De manera similar, para enviar un mensaje se utilizará el método post al cuál se le proporciona el tópico al cuál escribir y el mensaje a enviar; como ejemplo tenemos el siguiente código:
+
+##The “on” and “post” method
+
+Into its **setup section**, **Cloudino** permits to set some **Cloud services** in order to interact with a given device. In the portal, **Cloudino.io**, it is necessary to register any device in order to obtain a **“token”**, which is an access code to have a right entry to a specific device. In addition this password also generates a link between a registered user with a **WCC** device. Under this approach, the **WCC** is able to show actualized states that are being captured by the sensors that are connected to its ports, in the same manner, it can respond to messages that are sent from the Cloud.
+
+To receive messages from the server, it is necessary to add the method “on” of Cloudino class inside the setup() method of Arduino. This call requires to know which topic is going to be subscribed and which method should be invoked when the message is received. This method will receive a string with the message sent from the portal to the device. In the same manner to send a message from the device to the portal, the post() method of Cloudino receives a topic and the message to be sent.
+
+Please see the next lines of code:
 
 ```
 #include  <Cloudino.h>
@@ -54,8 +82,17 @@ void loop()
 }
 ```
 
-Otra función interesante es el uso de **timers**, estos existen en varias modalidades: intervalo, temporizador, intervalo por n veces o intervalo por n veces y al terminar invocar un segundo método. Para configurarlos sólo hay que invocar la función correspondiente: **setInterval**, **setTimeout**, o **setTimer**; todas reciben un long sin signo para definir los **milisegundos** a esperar y un método a ejecutar; en el caso de **setTimer** también recibe un entero para la cantidad de repeticiones y opcionalmente un segundo método a invocar al finalizar las repeticiones, como ejemplo tenemos el siguiente código:
+##The “Timers”
 
+Another interesting function is the timer() method of Cloudino, there are three modalities that we can use:
+
+1.	The temporized interval
+2.	The “n” times interval
+3.	The “n” times interval followed by a second method
+
+In order to call these three functions it is just necessary to invoke them: setInterval, setTimeout and setTimer. All of this functions receive a positive 'long type value' to define, in milliseconds, the time interval, also they receive the name of the method to be executed. In a particular case, the setTimer function also receives a positive ‘integer type value’ to define the number of times the interval is going to be repeated. Optionally a second method can be invoked to be executed at the end of the repetitions.
+
+Please see the next lines of code:
 ```
 #include <Cloudino.h>
 
@@ -90,9 +127,6 @@ void setup() {
   setBlink1();
   cdino.begin();
 }
-
-void loop() {
-  cdino.loop();
-}
 ```
-Al utilizar **Cloudino** podemos realizar proyectos que interactúan con servicios en la nube sin la necesidad de programar todos los detalles de los protocolos de comunicación, para crear un módulo Cloudino sólo se necesita un **ESP8266** con el **firmware de Cloudino** que se encuentra [aquí](https://github.com/Cloudino/Cloudino-Firmware), y conectarlo por los pines de comunicación serial entre ambas placas de manera cruzada.
+
+Cloudino or specifically the Wifi Cloud Connector is a device that allows user to link its projects to cloud services, its particularity is that it has a set of preprogrammed IoT protocols that allow an easy connection to internet. Cloudino is an open source project that can be built by users, its WCC just need an ESP8266 chip and the firmware of Cloudino to be used, this firmware can be found here. 
