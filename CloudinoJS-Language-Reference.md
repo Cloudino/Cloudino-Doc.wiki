@@ -53,9 +53,13 @@ digitalWrite(1,HIGH);
 ```
 
 #### Cloudino
-* Cloudino.post(topic,data)
-* Cloudino.print(txt)
-* Cloudino.on(topic, funct)
+* Cloudino.post(topic,data)           //Post Message to Server
+* Cloudino.localPost(topic, data, ip) //Post Message to Local IP
+* Cloudino.localBCPost(topic, data)   //Post Message to Local Broadcast
+* Cloudino.print(txt)                 //Print text to server console
+* Cloudino.on(topic, funct)           //Subscribe to server topic
+* Cloudino.onLocal(topic, funct)      //Subscribe to local topic
+
 
 #### GPIO
 * HIGH=1;
