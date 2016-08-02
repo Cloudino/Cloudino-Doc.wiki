@@ -57,8 +57,11 @@ digitalWrite(1,HIGH);
 * Cloudino.localPost(topic, data, ip) //Post Message to Local IP
 * Cloudino.localBCPost(topic, data)   //Post Message to Local Broadcast
 * Cloudino.print(txt)                 //Print text to server console
-* Cloudino.on(topic, funct)           //Subscribe to server topic
-* Cloudino.onLocal(topic, funct)      //Subscribe to local topic
+* Cloudino.on(topic, funct)           //Subscribe to server topic, func=function(msg){}
+* Cloudino.onLocal(topic, funct)      //Subscribe to local topic, func=function(msg){}
+* Cloudino.onAny=funct                //Subscribe to any topic, func=function(topic,msg){}
+* Cloudino.onLocalAny=funct           //Subscribe to any local topic, func=function(topic,msg){}
+
 
 
 #### GPIO
