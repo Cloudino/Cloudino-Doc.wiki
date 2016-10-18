@@ -126,8 +126,8 @@ setInterval(function(){
 },1000);
 ```
 
-## Read HCSR04 Sensor
-Read a HCSR04 Sensor
+## Read HC-SR04 Sensor
+Read a HC-SR04 Sensor
 ```
 require("Cloudino");
 require("Timer");
