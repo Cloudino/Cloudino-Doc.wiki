@@ -145,14 +145,22 @@ setInterval(function(){
 ## HTTP Get 
 Stream data to data.sparkfun.com
 ```
-//import Cloudino and HTTP
+//import Cloudino, Timer, HTTP and DHT11
 require("Cloudino");
+require("Timer");
+require("DHT11");
 require("HTTP");
 
-var ret=HTTP.get("http://data.sparkfun.com/input/w9JNOWYqwzTk1QdbgDpBU3do1PA?private_key=OaxZO7dNjBfvPZm8ODVEHxO43y5&humidity=30&temp=23");
-if(ret!==undefined){
-  Cloudino.print(ret); 
-}else {
-  Cloudino.print("Error getting data");
-}
+//Create timer every second (1000ms)
+setInterval(function() {
+    //Read DHT11 on GPIO 14
+    var sens = DHT11.read(14);
+    //Post temperature an humidity data to data.sparkfun.com
+    var ret = HTTP.get("https://data.sparkfun.com/input/VGxL9RrYW8SmpLdOXyOR?private_key=9YdKp5nDqVUkXx2pr7pg&humidity=2" + sens.humidity + "&temp=" + sens.temperature);
+    if (ret !== undefined) {
+        Cloudino.print(ret);
+    } else {
+        Cloudino.print("Error getting data");
+    }
+}, 1000);
 ```
