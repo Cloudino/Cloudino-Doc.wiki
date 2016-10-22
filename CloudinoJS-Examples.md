@@ -144,6 +144,7 @@ setInterval(function(){
 
 ## HTTP Get 
 Stream data to data.sparkfun.com
+public url: https://data.sparkfun.com/streams/VGxL9RrYW8SmpLdOXyOR
 ```
 //import Cloudino, Timer, HTTP and DHT11
 require("Cloudino");
