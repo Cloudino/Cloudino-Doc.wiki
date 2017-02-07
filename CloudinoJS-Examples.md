@@ -184,7 +184,7 @@ setInterval(function(){
 },1000);
 ```
 
-## RCSwitch 
+## RCSwitch Send Data
 Send RC Code
 ```
 require("Timer");
