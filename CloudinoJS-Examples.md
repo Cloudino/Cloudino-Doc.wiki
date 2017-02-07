@@ -165,6 +165,24 @@ setInterval(function() {
 }, 1000);
 ```
 
+## RCSwitch Read Data
+Read RC Code
+```
+require("Timer");
+require("RCSwitch");
+require("JSON");
+
+//function RCSwitch.enableReceive(pin)
+RCSwitch.enableReceive(4);
+
+setInterval(function(){
+  var r=RCSwitch.receive();
+  if(r!=undefined)
+  {
+    print("Response:"+JSON.stringify(r));
+  }
+},1000);
+```
 
 ## RCSwitch 
 Send RC Code
