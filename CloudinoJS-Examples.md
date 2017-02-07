@@ -164,3 +164,23 @@ setInterval(function() {
     }
 }, 1000);
 ```
+
+
+## RCSwitch 
+Send RC Code
+```
+require("Timer");
+require("RCSwitch");
+
+//function RCSwitch.enableTransmit(protocol,pin,pulseLength,repeat)
+RCSwitch.enableTransmit(1,5,185,10);
+
+var switch=false;
+
+setInterval(function(){
+  //function RCSwitch.send(code)
+  if(switch)RCSwitch.send("110101010101010100000011");
+  else RCSwitch.send("110101010101010100001100");
+  switch=!switch;
+},1000);
+```
