@@ -1,10 +1,20 @@
-The WiFi Cloud Connector is based on the ESP8266 module and is one of the main component of the Cloudino Platform which allows you to connect any Arduino or Microcontroller to the Internet in simple way.
-
-The WiFi Cloud Connector is not like an Arduino shield, is an other processor working in parallel dedicated only to the network layer including the IoT protocols, leaving the Arduino dedicated to the connectivity with the sensors and actuators, while allowing reprogramming Arduino via WiFi or Cloud.
-
-## Cloudino Connector 
+## Cloudino WiFi Connector 
 
 ![Cloudino CC](https://github.com/Cloudino/Cloudino-Doc/raw/master/Cloudino.png)
+
+The **Cloudino WiFi Connector**, which is a little, inexpensive and powerful IoT Chip, that **has preprogrammed** the most common IoT protocols like a **MQTT** or the **NGSI** for the Orion Context Broker, that allows everyone to start sending information to the Cloud without any additional programming effort.
+
+The WiFi Cloud Connector is based on the ESP8266 module and is one of the main component of the Cloudino Platform which allows you to connect any Arduino or Microcontroller to the Internet in simple way.
+
+We can see the **WiFI Cloud Connector** as an **IoT Router**, where let us configure using a simple web browser, the internet settings as well as the IoT protocol that the chip will use.
+
+An other important characteristic of the **WiFi Cloud Connector** is that can **working in parallel with the Arduino**, the WCC can be used as an **Arduino Cloud Programmer**, I mean, we can reprogram the Arduino via Cloud.
+
+The WiFi Cloud Connector working with Arduino is not like an Arduino shield, is an other processor working in parallel dedicated only to the network layer including the IoT protocols, leaving the Arduino dedicated to the connectivity with the sensors and actuators, while allowing reprogramming Arduino via WiFi or Cloud.
+
+The WiFi Cloud Connector can be used as we mention as an **additional microcontroller dedicated to the network layer, working in parallel with actual microcontroller solutions like arduino**. But also can be used as a **stand alone device** for directly communicate the real-life objects to the internet.  
+
+As we see in the diagram, the **Wifi Cloud Connector** has **11 digital GPIOs and only one analog GPIO**, that we can use for connect sensors and actuator directly to the chip, without the necessity to add an Arduino and can be programmed using and **JavaScript Engine** that is working inside the chip.
 
 If you want to make your own Cloudino Module you can start with:
 * [Cloudino Connector Squema](https://github.com/Cloudino/Cloudino-Doc/wiki/Cloudino-WiFi-Connector-Schema)
