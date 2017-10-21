@@ -36,7 +36,7 @@ void loop() //this is the void loop() method of Arduino
 }
 ```
 
-###The Print method.
+### The Print method.
 
 Once the Arduino board is programed it can send or receive messages from the Cloud, by this protocol it is possible to interact with physical objects and get information about the variables that they are measuring and set a possible response. **Cloudino** has a console of messages where they can be seen, like a ‘hello world’ message, which traditionally indicates that everything is running properly. So, using this tool it is possible to make debugging from the Cloud side without being connected to a wire like typically is done using the Arduino configuration.
 
@@ -49,7 +49,7 @@ Please see the next line of code:
 cdino.print("Hola Mundo!");
 ```
 
-##The “on” and “post” method
+## The “on” and “post” method
 
 Into its **setup section**, **Cloudino** permits to set some **Cloud services** in order to interact with a given device. In the portal, **Cloudino.io**, it is necessary to register any device in order to obtain a **“token”**, which is an access code to have a right entry to a specific device. In addition this password also generates a link between a registered user with a **WCC** device. Under this approach, the **WCC** is able to show actualized states that are being captured by the sensors that are connected to its ports, in the same manner, it can respond to messages that are sent from the Cloud.
 
@@ -82,7 +82,7 @@ void loop()
 }
 ```
 
-##The “Timers”
+## The “Timers”
 
 Another interesting function is the timer() method of Cloudino, there are three modalities that we can use:
 
