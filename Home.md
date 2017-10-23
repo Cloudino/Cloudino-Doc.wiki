@@ -25,3 +25,8 @@ Cloudino is developed and maintained by INFOTEC (Public Research Center of CONAC
   - [Orion Context Broker Connector](https://github.com/Cloudino/Cloudino-Doc/wiki/Orion-Context-Broker-Connector)
   - [MQTT Connector](https://github.com/Cloudino/Cloudino-Doc/wiki/MQTT-Connector)
   - [Blynk Connector](https://github.com/Cloudino/Cloudino-Doc/wiki/Blink-Connector)
+- [Cloudino Programing](https://github.com/Cloudino/Cloudino-Doc/wiki/Cloudino-Programming)
+  - [CloudinoJS Language Reference](https://github.com/Cloudino/Cloudino-Doc/wiki/CloudinoJS-Language-Reference)
+  - [CloudinoJS Examples](https://github.com/Cloudino/Cloudino-Doc/wiki/CloudinoJS-Examples)
+  - [Cloudino Library for Arduino](https://github.com/Cloudino/Cloudino-Doc/wiki/Cloudino-Library-for-Arduino)
+
