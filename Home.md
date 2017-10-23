@@ -29,4 +29,5 @@ Cloudino is developed and maintained by INFOTEC (Public Research Center of CONAC
   - [CloudinoJS Language Reference](https://github.com/Cloudino/Cloudino-Doc/wiki/CloudinoJS-Language-Reference)
   - [CloudinoJS Examples](https://github.com/Cloudino/Cloudino-Doc/wiki/CloudinoJS-Examples)
   - [Cloudino Library for Arduino](https://github.com/Cloudino/Cloudino-Doc/wiki/Cloudino-Library-for-Arduino)
+  - [Arduino Examples](https://github.com/Cloudino/Cloudino-Doc/wiki/Arduino-Examples)
 
